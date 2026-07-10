@@ -1,0 +1,1 @@
+// Native HTML validation enabled.

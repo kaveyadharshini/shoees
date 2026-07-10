@@ -1,0 +1,2 @@
+id,name,email,password,phone,address,role
+1,Kaveyadharshini M,kaveyadharshini30@gmail.com,scrypt:32768:8:1$wggVJWKnaqTFGTzE$eea2197a774c5ef218cd3450079a45681199955fc6644d57a95118f0c5798472fd7b1aa4c028e37026968ffb0bec0371323579c970743ba6a367cf4c94a9d2dd,7010646934,,user

@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="container py-5"><h1>All Shoes</h1><input id="search" class="form-control form-control-lg my-4" placeholder="Search name or brand..."><div id="grid" class="row row-cols-1 row-cols-md-4 g-4">{% for p in products %}{% include "_card.html" %}{% endfor %}</div></div>{% endblock %}

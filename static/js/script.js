@@ -1,0 +1,1 @@
+const s=document.querySelector("#search");if(s)s.oninput=()=>{document.querySelectorAll(".product").forEach(x=>x.parentElement.style.display=x.innerText.toLowerCase().includes(s.value.toLowerCase())?"":"none")};

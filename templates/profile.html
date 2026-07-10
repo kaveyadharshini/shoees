@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="container py-5"><div class="glass"><h1>{{session.user.name}}</h1><p>{{session.user.email}}</p><p>{{session.user.phone}}</p><a href="/orders" class="btn btn-accent">View Orders</a> <a href="/logout" class="btn btn-outline-light">Logout</a></div></div>{% endblock %}

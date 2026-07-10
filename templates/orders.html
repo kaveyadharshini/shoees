@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="container py-5"><h1>Order History</h1>{% for o in orders %}<div class="glass my-3"><h4>{{o.id}} <span class="badge">{{o.status}}</span></h4><p>{{o.date}} · ₹{{o.price}}</p></div>{% else %}<p>No orders yet.</p>{% endfor %}</div>{% endblock %}
